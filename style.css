@@ -14,43 +14,44 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
+
 .overlap-cards-container {
     position: relative;
-    width: 340px;
-    height: 420px;
+    width: 240px;
+    height: 320px;
     margin: 40px auto;
 }
 
 .overlap-card {
     position: absolute;
-    width: 120px;
-    height: 200px;
+    width: 100px;
+    height: 170px;
     top: 40px;
     left: 70px;
     border-radius: 16px;
     box-shadow: 0 4px 24px #0002;
     cursor: pointer;
-    transition: box-shadow 0.2s, transform 0.2s;
+    transition: box-shadow 0.5s, transform 0.2S;
     z-index: 1;
 }
 
 .overlap-card.card1 {
     transform: translateX(-60px) rotate(-8deg);
-    background: url(https://www.dropbox.com/scl/fi/gqv43ayle4nwchsnpk5mr/4419766.jpg?rlkey=senxaocugcw75qm5mrd2v1ua2&st=ujubzbd4&dl=1) center center / cover no-repeat;
+    background: url(https://www.dropbox.com/scl/fi/gqv43ayle4nwchsnpk5mr/4419766.jpg?rlkey=senxaocugcw75qm5mrd2v1ua2&st=ujubzbd4&dl=1) center center / cover ;
 }
 
 .overlap-card.card2 {
     transform: translateX(0px) rotate(0deg);
-    background: url(https://www.dropbox.com/scl/fi/xd3h3mrs7oefrcarhtu0z/desktop-wallpaper-rainbow-neon-flame-lamborghini-flaming-cars.jpg?rlkey=6zxck8de0ufvabsrcg3m4t419&st=0zqcikfp&dl=1) center center / cover no-repeat;
+    background: url(https://www.dropbox.com/scl/fi/xd3h3mrs7oefrcarhtu0z/desktop-wallpaper-rainbow-neon-flame-lamborghini-flaming-cars.jpg?rlkey=6zxck8de0ufvabsrcg3m4t419&st=0zqcikfp&dl=1) center center / cover ;
 }
 
 .overlap-card.card3 {
     transform: translateX(60px) rotate(8deg);
-    background: url(https://www.dropbox.com/scl/fi/gqv43ayle4nwchsnpk5mr/4419766.jpg?rlkey=senxaocugcw75qm5mrd2v1ua2&st=ujubzbd4&dl=1) center center / cover no-repeat;
+    background: url(https://www.dropbox.com/scl/fi/gqv43ayle4nwchsnpk5mr/4419766.jpg?rlkey=senxaocugcw75qm5mrd2v1ua2&st=ujubzbd4&dl=1) center center / cover ;
 }
 
 .overlap-card:hover {
     z-index: 10;
-    box-shadow: 0px 8px 32px #0003;
-    transform: translateY(-10px) scale(1.5);
+    box-shadow: 0px 8px 32px rgb(0, 0, 0);
+    transform: translateY(-5px) scale(1.3);
 }
